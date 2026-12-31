@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>master — portfolio</title>
+<meta name="claude:search" content="Portfolio de développeur au thème code et terminal. Présentation, compétences, projets GitHub et terminal interactif.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a href="#accueil">~/accueil</a>
+  <a href="#apropos">à-propos</a>
+  <a href="#competences">compétences</a>
+  <a href="#projets">projets</a>
+  <a href="#terminal">terminal</a>
+</nav>
+
+<main>
+  <section id="accueil">
+    <p>&gt; print("Salut, moi c'est")</p>
+    <h1><span id="nom">master</span><span id="curseur">_</span></h1>
+    <p id="phrase">Développeur Python en exploration.</p>
+    <p><a href="https://github.com/masters4346734" target="_blank" rel="noopener">→ Mon GitHub</a></p>
+  </section>
+
+  <section id="apropos">
+    <h2>À propos</h2>
+<pre><span class="mot">class</span> Master:
+    pseudo = <span class="txt">"master"</span>
+    langage_principal = <span class="txt">"Python"</span>
+    en_apprentissage = [<span class="txt">"HTML"</span>, <span class="txt">"CSS"</span>, <span class="txt">"JavaScript"</span>]
+    passions = [<span class="txt">"cybersécurité"</span>, <span class="txt">"découvrir de nouvelles choses"</span>]</pre>
+  </section>
+
+  <section id="competences">
+    <h2>Compétences</h2>
+    <div class="grille">
+      <div class="carte"><h3>Python</h3><p>Le langage où je suis le plus à l'aise.</p></div>
+      <div class="carte"><h3>HTML · CSS</h3><p>En apprentissage : structure et style des pages web.</p></div>
+      <div class="carte"><h3>JavaScript</h3><p>En apprentissage : rendre les pages interactives.</p></div>
+      <div class="carte"><h3>Cybersécurité</h3><p>Un domaine qui me passionne et que j'explore.</p></div>
+    </div>
+  </section>
+
+  <section id="projets">
+    <h2>Projets</h2>
+    <div class="grille" id="depots">
+      <div class="carte"><h3>Mes dépôts</h3><p><a href="https://github.com/masters4346734?tab=repositories" target="_blank" rel="noopener">Voir mes projets sur GitHub →</a></p></div>
+    </div>
+  </section>
+
+  <section id="terminal">
+    <h2>Terminal</h2>
+    <div class="carte">
+      <div id="sortie" aria-live="polite">Tape "help" puis Entrée.</div>
+      <form id="formulaire">
+        <label for="commande">$</label>
+        <input id="commande" autocomplete="off" autocapitalize="off" spellcheck="false">
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>Fait avec HTML, CSS et JavaScript · master</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
